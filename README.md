@@ -14,21 +14,21 @@ HTML5, CSS3.
 
 ## URL pública
 
-🔗 **[https://TU-PROYECTO.vercel.app](https://TU-PROYECTO.vercel.app)** ← reemplazar por la URL real una vez desplegado.
+https://mi-primera-web-eight-xi.vercel.app/#habilidades
 
 ## Evidencias
 
 ### 1. Repositorio en GitHub
 
-![Repositorio en GitHub](evidencias/01-repositorio-github.png)
+(image.png)
 
 ### 2. Proyecto importado/desplegado en Vercel
 
-![Despliegue en Vercel](evidencias/02-deploy-vercel.png)
+(image2.png)
 
 ### 3. Página funcionando en producción
 
-![Página en producción](evidencias/03-pagina-en-produccion.png)
+(image1.png)
 
 ## Autor
 
