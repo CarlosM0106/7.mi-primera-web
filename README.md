@@ -19,16 +19,13 @@ https://mi-primera-web-eight-xi.vercel.app/#habilidades
 ## Evidencias
 
 ### 1. Repositorio en GitHub
-
-hoja-de-vida-web/images/image.png
+![Repositorio](evidencias/repositorio.png)
 
 ### 2. Proyecto importado/desplegado en Vercel
-
-hoja-de-vida-web/images/image2.png
+![Despliegue](evidencias/despliegue.png)
 
 ### 3. Página funcionando en producción
-
-hoja-de-vida-web/images/image1.png
+![Funcionando](evidencias/funcionando.png)
 
 ## Autor
 
